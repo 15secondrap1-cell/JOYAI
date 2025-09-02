@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Joy Image Generator",
+  "description": "A simple and beautiful web application to generate and edit images using AI. Provide a text prompt, optionally add your own images, select an aspect ratio, and let Joy create stunning visuals for you.",
+  "requestFramePermissions": []
+}
